@@ -1,0 +1,18 @@
+# Unpinned: the original environment versions are not recorded in the repository.
+# astra-toolbox and tomosipo are usually easiest to install with conda.
+torch
+torchvision
+numpy
+scipy
+matplotlib
+pyyaml
+tqdm
+tensorboard
+scikit-image
+opencv-python
+pillow
+requests
+lmdb
+tomosipo
+astra-toolbox
+spekpy
