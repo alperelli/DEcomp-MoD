@@ -4,9 +4,6 @@ import numbers
 import torchvision.transforms as transforms
 import torchvision.transforms.functional as F
 from torchvision.datasets import CIFAR10
-from datasets.celeba import CelebA
-from datasets.ffhq import FFHQ
-from datasets.lsun import LSUN
 from torch.utils.data import Subset
 import numpy as np
 from datasets.aapmct import AAPMCT

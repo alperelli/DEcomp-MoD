@@ -12,7 +12,6 @@ scikit-image
 opencv-python
 pillow
 requests
-lmdb
 tomosipo
 astra-toolbox
 spekpy
